@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Shop smart. Live better. Discover handpicked products across fashion, electronics, home and lifestyle.">
+<title>SHOPO — Shop Smart, Live Better</title>
+<style>
+:root{--bg:#090910;--panel:#141421;--panel2:#1b1b2b;--text:#f7f5ff;--muted:#aaa8bd;--purple:#9b35ff;--pink:#d34bff;--line:#29283a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% -10%,#32104e 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{max-width:1180px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:#0b0a12eF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:74px;display:flex;align-items:center;gap:28px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:25px;letter-spacing:-1px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#6e18d9,#d64cff);display:grid;place-items:center;box-shadow:0 0 24px #9b35ff66}.logo span{font-size:21px}.brand b{background:linear-gradient(90deg,#fff,#d9a8ff);background-clip:text;color:transparent}
+nav{display:flex;gap:22px;color:var(--muted);font-weight:600}nav a:hover{color:white}.search{margin-left:auto;display:flex;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;max-width:300px;width:100%}.search input{min-width:0;width:100%;border:0;background:transparent;color:white;padding:11px 13px;outline:none}.search button{border:0;background:transparent;color:white;padding:0 13px;cursor:pointer}.cart{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:10px 13px;color:white;cursor:pointer}
+.hero{padding:64px 0 48px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:#e1b8ff;background:#9b35ff1c;border:1px solid #9b35ff55;padding:7px 12px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-3px;margin:20px 0}.gradient{background:linear-gradient(90deg,#fff,#c17aff 60%,#ed75ff);background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:17px;max-width:520px}.actions{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}.btn{border:0;border-radius:12px;padding:13px 19px;font-weight:800;cursor:pointer}.primary{color:white;background:linear-gradient(100deg,#7a20df,#bd3df2);box-shadow:0 10px 30px #8d2be344}.secondary{background:var(--panel2);color:white;border:1px solid var(--line)}.hero-art{min-height:310px;border:1px solid #5d2c7c;border-radius:28px;background:radial-gradient(circle at 50% 45%,#6820a8 0,#27113d 40%,#15101f 75%);display:grid;place-items:center;position:relative;overflow:hidden}.hero-art:before,.hero-art:after{content:"";position:absolute;border:2px solid #c35aff88;border-radius:50%;width:300px;height:110px;transform:rotate(-24deg)}.hero-art:after{width:360px;height:145px;transform:rotate(22deg);border-color:#8128d9}.bag{font-size:112px;filter:drop-shadow(0 18px 18px #0009);z-index:1}.art-label{position:absolute;bottom:22px;letter-spacing:5px;font-size:12px;color:#ead5ff;font-weight:800}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 54px}.trust div{background:#12111b;border:1px solid var(--line);border-radius:14px;padding:16px;color:var(--muted);font-size:13px}.trust strong{display:block;color:white;font-size:14px;margin-bottom:3px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:36px 0 18px}.section-head h2{margin:0;font-size:28px;letter-spacing:-.8px}.section-head p{margin:4px 0 0;color:var(--muted)}.categories{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.cat{border:1px solid var(--line);border-radius:16px;padding:18px;background:linear-gradient(145deg,#1b1727,#11111a);text-align:center;cursor:pointer;color:white}.cat span{font-size:30px;display:block;margin-bottom:8px}.cat:hover,.cat.active{border-color:#a13cff;box-shadow:0 0 0 1px #a13cff44}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product{background:linear-gradient(160deg,#191827,#11111a);border:1px solid var(--line);border-radius:18px;overflow:hidden}.product-art{height:155px;display:grid;place-items:center;font-size:65px;background:radial-gradient(circle,#38204d,#171421 70%)}.product-info{padding:15px}.tag{font-size:11px;color:#d9aaff;text-transform:uppercase;letter-spacing:1px;font-weight:800}.product h3{font-size:15px;margin:6px 0}.price{font-size:18px;font-weight:900}.old{font-size:12px;color:var(--muted);text-decoration:line-through;margin-left:7px}.product button{width:100%;margin-top:12px}.empty{color:var(--muted);padding:28px;text-align:center;border:1px dashed var(--line);border-radius:14px;display:none}
+footer{border-top:1px solid var(--line);margin-top:70px;padding:28px 0 40px;color:var(--muted)}footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:850px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:42px}.hero-art{min-height:240px}.products{grid-template-columns:repeat(2,1fr)}.trust{grid-template-columns:repeat(2,1fr)}.categories{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:480px){.wrap{padding:0 14px}.nav{gap:10px;height:64px}.brand{font-size:21px}.search{max-width:none}.search input{padding:9px}.cart{padding:9px}.hero h1{letter-spacing:-2px}.categories{grid-template-columns:repeat(2,1fr)}.products{gap:10px}.product-art{height:125px}.product-info{padding:11px}.section-head h2{font-size:24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="logo"><span>🛍️</span></span><b>SHOPO</b></a>
+<nav><a href="#home">Home</a><a href="#categories">Categories</a><a href="#trending">Trending</a></nav>
+<div class="search"><input id="search" placeholder="Search products..." aria-label="Search products"><button id="searchBtn" aria-label="Search">⌕</button></div>
+<button class="cart" id="cartBtn">🛒 <span id="cartCount">0</span></button>
+</div></header>
+<main class="wrap">
+<section class="hero" id="home">
+<div><span class="eyebrow">✦ Your everyday shopping hub</span><h1>Shop smart.<br><span class="gradient">Live better.</span></h1><p>Discover exciting finds across fashion, electronics, home and lifestyle — all in one place.</p><div class="actions"><a class="btn primary" href="#trending">Explore products&nbsp; →</a><a class="btn secondary" href="#categories">Browse categories</a></div></div>
+<div class="hero-art"><div class="bag">🛍️</div><div class="art-label">SHOP SMART • LIVE BETTER</div></div>
+</section>
+<section class="trust"><div>🔒<strong>Safe discovery</strong>Shop with confidence</div><div>✨<strong>Handpicked finds</strong>Ideas worth exploring</div><div>🚚<strong>Easy shopping</strong>Visit trusted stores</div><div>💜<strong>Made for you</strong>Everyday inspiration</div></section>
+<section id="categories"><div class="section-head"><div><h2>Shop by category</h2><p>Find something you'll love</p></div></div><div class="categories">
+<button class="cat active" data-category="All"><span>✨</span>All</button><button class="cat" data-category="Fashion"><span>👟</span>Fashion</button><button class="cat" data-category="Electronics"><span>🎧</span>Electronics</button><button class="cat" data-category="Home"><span>🏡</span>Home</button><button class="cat" data-category="Beauty"><span>🧴</span>Beauty</button>
+</div></section>
+<section id="trending"><div class="section-head"><div><h2>Trending picks</h2><p>Popular finds to explore</p></div><span class="tag">UPDATED COLLECTION</span></div><div class="products" id="products">
+<article class="product" data-category="Fashion" data-name="Everyday sneakers"><div class="product-art">👟</div><div class="product-info"><span class="tag">Fashion</span><h3>Everyday Sneakers</h3><div class="price">Explore deals</div><button class="btn secondary shop" data-query="everyday sneakers">View options ↗</button></div></article>
+<article class="product" data-category="Electronics" data-name="Wireless headphones"><div class="product-art">🎧</div><div class="product-info"><span class="tag">Electronics</span><h3>Wireless Headphones</h3><div class="price">Explore deals</div><button class="btn secondary shop" data-query="wireless headphones">View options ↗</button></div></article>
+<article class="product" data-category="Home" data-name="Minimal table lamp"><div class="product-art">💡</div><div class="product-info"><span class="tag">Home</span><h3>Minimal Table Lamp</h3><div class="price">Explore deals</div><button class="btn secondary shop" data-query="minimal table lamp">View options ↗</button></div></article>
+<article class="product" data-category="Beauty" data-name="Skincare essentials"><div class="product-art">🧴</div><div class="product-info"><span class="tag">Beauty</span><h3>Skincare Essentials</h3><div class="price">Explore deals</div><button class="btn secondary shop" data-query="skincare essentials">View options ↗</button></div></article>
+</div><div class="empty" id="empty">No products match your search. Try another keyword.</div></section>
+</main>
+<footer><div class="wrap foot"><div><strong style="color:white">SHOPO</strong><br>Shop smart • Live better</div><div>© <span id="year"></span> Shopo. All rights reserved.<br><small>Product links can be connected to affiliate partners when your accounts are ready.</small></div></div></footer>
+<script>
+const cards=[...document.querySelectorAll('.product')];let category='All',cart=0;
+function filter(){const q=document.querySelector('#search').value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(category==='All'||c.dataset.category===category)&&(!q||c.dataset.name.toLowerCase().includes(q)||c.dataset.category.toLowerCase().includes(q));c.style.display=ok?'':'none';if(ok)shown++});document.querySelector('#empty').style.display=shown?'none':'block'}
+document.querySelectorAll('.cat').forEach(b=>b.addEventListener('click',()=>{category=b.dataset.category;document.querySelectorAll('.cat').forEach(x=>x.classList.toggle('active',x===b));filter()}));
+document.querySelector('#search').addEventListener('input',filter);document.querySelector('#searchBtn').addEventListener('click',filter);
+document.querySelectorAll('.shop').forEach(b=>b.addEventListener('click',()=>{const q=encodeURIComponent(b.dataset.query);window.open('https://www.google.com/search?tbm=shop&q='+q,'_blank','noopener')}));
+document.querySelector('#cartBtn').addEventListener('click',()=>alert('Your saved shopping list is coming soon. Choose “View options” to explore products.'));
+document.querySelector('#year').textContent=new Date().getFullYear();
+</script>
+</body></html>
